@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOLA MUNDO</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #333;
+        }
+
+        h1 span {
+            color: #2E86C1;
+        }
+
+        p {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #333;
+        }
+
+        .contenedor {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        /* Tarjeta base */
+        .tarjeta {
+            width: 300px;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Cabeceras de diferentes colores */
+        .tarjeta-header {
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .header-azul {
+            background-color: #2E86C1;
+        }
+
+        .header-verde {
+            background-color: #27AE60;
+        }
+
+        .header-naranja {
+            background-color: #E67E22;
+        }
+
+        .header-rojo {
+            background-color: #E74C3C;
+        }
+
+        .header-purpura {
+            background-color: #9B59B6;
+        }
+
+        /* Cuerpo de la tarjeta */
+        .tarjeta-body {
+            padding: 25px;
+        }
+
+        .tarjeta-body h3 {
+            margin-bottom: 15px;
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .tarjeta-body p {
+            margin-bottom: 15px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Precio con diferentes formatos de color */
+        .precio {
+            font-size: 28px;
+            font-weight: bold;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .precio-azul {
+            color: #2E86C1;
+        }
+
+        .precio-verde {
+            color: rgb(39, 174, 96);
+        }
+
+        .precio-rojo {
+            color: rgba(231, 76, 60, 1);
+        }
+
+        .precio-naranja {
+            color: hsl(22, 82%, 52%);
+        }
+
+        /* Botón */
+        .btn {
+            display: block;
+            padding: 12px;
+            text-align: center;
+            text-decoration: none;
+            color: white;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-azul {
+            background-color: #2E86C1;
+        }
+
+        .btn-azul:hover {
+            background-color: #1B4F72;
+        }
+
+        .btn-verde {
+            background-color: #27AE60;
+        }
+
+        .btn-verde:hover {
+            background-color: #1E8449;
+        }
+
+        .btn-naranja {
+            background-color: #E67E22;
+        }
+
+        .btn-naranja:hover {
+            background-color: #B85E0F;
+        }
+
+        /* Pie de tarjeta */
+        .tarjeta-footer {
+            background-color: #f9f9f9;
+            padding: 15px 25px;
+            border-top: 1px solid #eee;
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* COMPLETAR: Agregar más tarjetas con diferentes combinaciones de color */
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1> Hola mundo welcome to WebServer. </h1>
+
+    </header>
+    <p>Bienvenido a nuestro servidor web.</p>
+
+    <div class="contenedor">
+
+        <!-- Tarjeta Azul: Contenedor Web -->
+        <div class="tarjeta">
+            <div class="tarjeta-header header-azul">
+                <h2>Contenedor Web</h2>
+            </div>
+            <div class="tarjeta-body">
+                <h3>Características</h3>
+                <p>✓ Entorno aislado (Docker / LXC)</p>
+                <p>✓ Microservicios y ligereza</p>
+                <p>✓ Despliegue rápido y escalable</p>
+                <div class="precio precio-azul">Virtualización</div>
+                <a href="#" class="btn btn-azul">Ver más</a>
+            </div>
+            <div class="tarjeta-footer">
+                Infraestructura ágil
+            </div>
+        </div>
+
+        <!-- Tarjeta Verde: Servidor Web -->
+        <div class="tarjeta">
+            <div class="tarjeta-header header-verde">
+                <h2>Servidor Web</h2>
+            </div>
+            <div class="tarjeta-body">
+                <h3>Características</h3>
+                <p>✓ Procesamiento HTTP / HTTPS</p>
+                <p>✓ Nginx, Apache o IIS</p>
+                <p>✓ Gestión de tráfico y proxy</p>
+                <div class="precio precio-verde">Host / Daemon</div>
+                <a href="#" class="btn btn-verde">Ver más</a>
+            </div>
+            <div class="tarjeta-footer">
+                Entrega de contenido
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
